@@ -9,7 +9,6 @@ ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "catalog" / "events.json"
 STATS = ROOT / "api" / "stats.json"
 BADGE = ROOT / "api" / "events-badge.json"
-WEB_DATA = ROOT / "website" / "data" / "events.json"
 
 
 def build():
@@ -48,7 +47,6 @@ def main():
     outputs = {
         STATS: render(stats),
         BADGE: render(badge),
-        WEB_DATA: render(data),
     }
     if args.check:
         stale = [str(path.relative_to(ROOT)) for path, content in outputs.items() if not path.exists() or path.read_text(encoding="utf-8") != content]
@@ -62,7 +60,7 @@ def main():
     for path, content in outputs.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
-    print(f"Built stats and website data for {stats['events']} events.")
+    print(f"Built stats for {stats['events']} events.")
 
 
 if __name__ == "__main__":

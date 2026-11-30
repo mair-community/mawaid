@@ -49,7 +49,7 @@ It is supported by:
 - `taxonomy/` — controlled event types and supporting vocabularies
 - `docs/schema.md` — field reference
 - `scripts/validate_catalog.py` — catalog validation
-- `scripts/build_stats.py` — generated statistics and website data
+- `scripts/build_stats.py` — generated statistics data
 
 ## Repository structure
 
