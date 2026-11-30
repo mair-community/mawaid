@@ -1,0 +1,1613 @@
+{
+  "name": "MAIR MAWAID",
+  "schema_version": "1.0",
+  "scope": "AI-related events taking place in Morocco",
+  "allowed_event_types": [
+    "conference",
+    "workshop",
+    "hackathon",
+    "summer_school",
+    "winter_school",
+    "spring_school",
+    "autumn_school",
+    "school",
+    "meetup",
+    "seminar",
+    "competition",
+    "symposium",
+    "bootcamp",
+    "summit",
+    "forum",
+    "expo"
+  ],
+  "events": [
+    {
+      "id": "aicset-2025",
+      "title": "AICSET 2025",
+      "event_type": [
+        "conference"
+      ],
+      "description": "International conference on artificial intelligence and cognitive science for emerging technologies.",
+      "topics": [
+        "artificial-intelligence",
+        "cognitive-science",
+        "emerging-technologies"
+      ],
+      "audience": [
+        "researchers",
+        "students",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://aicset.sciencesconf.org/"
+      }
+    },
+    {
+      "id": "icai-2025",
+      "title": "ICAI 2025 – International Conference on Applied Informatics",
+      "event_type": [
+        "conference"
+      ],
+      "description": "International conference on applied informatics, including AI-related research.",
+      "topics": [
+        "applied-informatics",
+        "artificial-intelligence",
+        "data-science"
+      ],
+      "audience": [
+        "researchers",
+        "students",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://icai.itiud.org/"
+      }
+    },
+    {
+      "id": "supercomputing-africa-2025",
+      "title": "Supercomputing Africa 2025",
+      "event_type": [
+        "conference",
+        "workshop"
+      ],
+      "description": "African event focused on supercomputing, HPC and advanced computational applications.",
+      "topics": [
+        "high-performance-computing",
+        "scientific-computing",
+        "artificial-intelligence"
+      ],
+      "audience": [
+        "researchers",
+        "students",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Benguerir"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://toubkal.um6p.ma/supercomputingafrica"
+      }
+    },
+    {
+      "id": "devoxx-morocco-2025",
+      "title": "Devoxx Morocco 2025",
+      "event_type": [
+        "conference"
+      ],
+      "description": "Developer conference covering software engineering, cloud, data and AI.",
+      "topics": [
+        "software-engineering",
+        "artificial-intelligence",
+        "cloud",
+        "data"
+      ],
+      "audience": [
+        "developers",
+        "professionals",
+        "students"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://devoxx.ma/"
+      }
+    },
+    {
+      "id": "ethical-ai-research-oujda-2025",
+      "title": "International Colloquium: Ethical AI for Scientific and Medical Research",
+      "event_type": [
+        "conference",
+        "symposium"
+      ],
+      "description": "International colloquium on ethical artificial intelligence for scientific and medical research.",
+      "topics": [
+        "responsible-ai",
+        "health-ai",
+        "research-ethics"
+      ],
+      "audience": [
+        "researchers",
+        "students",
+        "health-professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Oujda"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": "2025-10-09",
+        "end": "2025-10-10"
+      },
+      "deadlines": [],
+      "links": {
+        "registration": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSeEE8H5gDjQUE_26pGzH2kpdq803XT41qay6DixbTcwKTYTvA/viewform"
+      }
+    },
+    {
+      "id": "m2garss-2026",
+      "title": "IEEE M2GARSS 2026",
+      "event_type": [
+        "conference"
+      ],
+      "description": "IEEE Mediterranean and Middle-East Geoscience and Remote Sensing Symposium in Marrakech.",
+      "topics": [
+        "remote-sensing",
+        "geospatial-ai",
+        "earth-observation"
+      ],
+      "audience": [
+        "researchers",
+        "students",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Marrakech"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://2026.m2garss.org/"
+      }
+    },
+    {
+      "id": "moroccoai-meta-ai-policy-2025",
+      "title": "AI Policies: Between Innovation and Regulation",
+      "event_type": [
+        "forum",
+        "conference"
+      ],
+      "description": "MoroccoAI and Meta forum on AI policy, innovation and regulation.",
+      "topics": [
+        "ai-policy",
+        "ai-governance",
+        "responsible-ai"
+      ],
+      "audience": [
+        "policymakers",
+        "researchers",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Rabat"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": "2025-10-28",
+        "end": "2025-10-28"
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://morocco.ai/events/forums/AI-Policy-MoroccoAI-Meta-2025/"
+      }
+    },
+    {
+      "id": "icaigt-2026",
+      "title": "ICAIGT 2026 – International Conference on AI and Geomatic Technology",
+      "event_type": [
+        "conference"
+      ],
+      "description": "International conference at the intersection of AI and geomatic technology.",
+      "topics": [
+        "artificial-intelligence",
+        "geospatial-ai",
+        "geomatics",
+        "remote-sensing"
+      ],
+      "audience": [
+        "researchers",
+        "students",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://icaigt.com/"
+      }
+    },
+    {
+      "id": "earth-sustainability-ai-space-2026",
+      "title": "AI's Role in Earth Sustainability: Space Technologies Serving Increasing Human Needs",
+      "event_type": [
+        "workshop"
+      ],
+      "description": "International workshop on AI and space technologies for Earth sustainability.",
+      "topics": [
+        "artificial-intelligence",
+        "space-tech",
+        "earth-observation",
+        "sustainability"
+      ],
+      "audience": [
+        "students",
+        "researchers",
+        "academics",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Rabat"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": "EMI, Mohammed V University"
+      },
+      "dates": {
+        "start": "2026-05-16",
+        "end": "2026-05-16"
+      },
+      "deadlines": [],
+      "links": {}
+    },
+    {
+      "id": "afretec-ecr-workshop-2026",
+      "title": "AFRETEC Early Career Researcher Workshop 2026",
+      "event_type": [
+        "workshop"
+      ],
+      "description": "Early-career research workshop covering funding, publication, responsible AI and research impact.",
+      "topics": [
+        "research-methods",
+        "responsible-ai",
+        "academic-careers"
+      ],
+      "audience": [
+        "phd-students",
+        "early-career-researchers"
+      ],
+      "organizers": [],
+      "format": "hybrid",
+      "location": {
+        "cities": [
+          "Ifrane"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": "Al Akhawayn University"
+      },
+      "dates": {
+        "start": "2026-05-07",
+        "end": "2026-05-07"
+      },
+      "deadlines": [
+        {
+          "type": "registration",
+          "date": "2026-05-03"
+        }
+      ],
+      "links": {}
+    },
+    {
+      "id": "icct-morocco-2026",
+      "title": "ICCT 2026 – International Conference on Convergent Technologies",
+      "event_type": [
+        "conference"
+      ],
+      "description": "International conference on convergent technologies with AI, computing and engineering tracks.",
+      "topics": [
+        "artificial-intelligence",
+        "computing",
+        "communications",
+        "emerging-technologies"
+      ],
+      "audience": [
+        "researchers",
+        "students",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Khouribga"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": "ENSA Khouribga"
+      },
+      "dates": {
+        "start": "2026-10-21",
+        "end": "2026-10-22"
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://icct.ma/"
+      }
+    },
+    {
+      "id": "aisa-2027",
+      "title": "AISA'27 – International Conference on Artificial Intelligence and Smart Applications",
+      "event_type": [
+        "conference"
+      ],
+      "description": "Conference on artificial intelligence, IoT and smart applications.",
+      "topics": [
+        "artificial-intelligence",
+        "iot",
+        "smart-applications"
+      ],
+      "audience": [
+        "researchers",
+        "students",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://aisa27.umpo.ma/"
+      }
+    },
+    {
+      "id": "jntmoia-2026",
+      "title": "JNTMOIA'26",
+      "event_type": [
+        "conference",
+        "workshop"
+      ],
+      "description": "Scientific event on AI, optimization and related engineering topics.",
+      "topics": [
+        "artificial-intelligence",
+        "optimization",
+        "engineering"
+      ],
+      "audience": [
+        "researchers",
+        "students"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Casablanca"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://sites.google.com/enscasa.ma/jntmoia26/accueil"
+      }
+    },
+    {
+      "id": "ascomp-2026",
+      "title": "ASCOMP 2026 Autumn School on Computational Optimization and AI",
+      "event_type": [
+        "autumn_school"
+      ],
+      "description": "Intensive school on machine learning and computational optimization with mini-courses and a poster session.",
+      "topics": [
+        "machine-learning",
+        "optimization",
+        "artificial-intelligence"
+      ],
+      "audience": [
+        "students",
+        "researchers"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Casablanca"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": "EMSI"
+      },
+      "dates": {
+        "start": "2026-11-03",
+        "end": "2026-11-06"
+      },
+      "deadlines": [
+        {
+          "type": "registration",
+          "date": "2026-10-01"
+        },
+        {
+          "type": "application_review",
+          "date": "2026-10-07"
+        }
+      ],
+      "links": {
+        "website": "https://school.icomp.cc/"
+      }
+    },
+    {
+      "id": "aicset-2026",
+      "title": "AICSET 2026",
+      "event_type": [
+        "conference"
+      ],
+      "description": "2nd International Conference on Artificial Intelligence and Cognitive Science for Emerging Technologies.",
+      "topics": [
+        "artificial-intelligence",
+        "cognitive-science",
+        "emerging-technologies"
+      ],
+      "audience": [
+        "researchers",
+        "students",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://aicset.org/"
+      }
+    },
+    {
+      "id": "sads-workshop-2026",
+      "title": "SADS'26 – International Workshop on Smart Applications and Digital Systems",
+      "event_type": [
+        "workshop"
+      ],
+      "description": "International workshop on smart applications and digital systems.",
+      "topics": [
+        "smart-systems",
+        "artificial-intelligence",
+        "digital-systems"
+      ],
+      "audience": [
+        "researchers",
+        "students"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Rabat"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": "2026-12-14",
+        "end": "2026-12-16"
+      },
+      "deadlines": [
+        {
+          "type": "paper_submission",
+          "date": "2026-10-10"
+        }
+      ],
+      "links": {
+        "website": "https://www.commnet-conf.org/SADS.php"
+      }
+    },
+    {
+      "id": "sads-2027",
+      "title": "SADS'2027 – International Conference on Smart Applications and Digital Systems",
+      "event_type": [
+        "conference"
+      ],
+      "description": "2nd International Conference on Smart Applications and Digital Systems.",
+      "topics": [
+        "smart-systems",
+        "artificial-intelligence",
+        "digital-systems"
+      ],
+      "audience": [
+        "researchers",
+        "students",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Rabat"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": "2027-10-14",
+        "end": "2027-10-15"
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://www.wdise-conf.org/"
+      }
+    },
+    {
+      "id": "jiama-2027",
+      "title": "JIAMA'27 – International Conference on Artificial Intelligence and Applied Mathematics",
+      "event_type": [
+        "conference"
+      ],
+      "description": "Conference at the intersection of artificial intelligence and applied mathematics.",
+      "topics": [
+        "artificial-intelligence",
+        "applied-mathematics",
+        "optimization",
+        "data-science"
+      ],
+      "audience": [
+        "researchers",
+        "phd-students",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "hybrid",
+      "location": {
+        "cities": [
+          "Tangier"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": "ENSI"
+      },
+      "dates": {
+        "start": "2027-04-20",
+        "end": "2027-04-21"
+      },
+      "deadlines": [
+        {
+          "type": "paper_submission",
+          "date": "2027-02-15"
+        },
+        {
+          "type": "notification",
+          "date": "2027-03-15"
+        },
+        {
+          "type": "registration",
+          "date": "2027-03-30"
+        },
+        {
+          "type": "camera_ready",
+          "date": "2027-04-10"
+        }
+      ],
+      "links": {
+        "website": "https://a2mia.org/jiama27"
+      }
+    },
+    {
+      "id": "water-hackathon-2025",
+      "title": "Water Innovation Hackathon 2025",
+      "event_type": [
+        "hackathon"
+      ],
+      "description": "Hackathon around water challenges and innovation, shared alongside the World Water Congress.",
+      "topics": [
+        "water",
+        "climate-tech",
+        "data",
+        "artificial-intelligence"
+      ],
+      "audience": [
+        "students",
+        "innovators"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://taplink.cc/hackathon2emeedition"
+      }
+    },
+    {
+      "id": "north-africa-dreamin-hackathon-2025",
+      "title": "North Africa Dreamin' Hackathon 2025",
+      "event_type": [
+        "hackathon"
+      ],
+      "description": "North Africa Dreamin' community hackathon.",
+      "topics": [
+        "software-engineering",
+        "artificial-intelligence",
+        "innovation"
+      ],
+      "audience": [
+        "developers",
+        "students"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://northafricadreamin.com/nad-hackathon-2025/"
+      }
+    },
+    {
+      "id": "technovate-healthtech-2025",
+      "title": "TechNovate Hackathon 2025 – HealthTech",
+      "event_type": [
+        "hackathon"
+      ],
+      "description": "Hackathon on digital health using AI, embedded systems and software engineering.",
+      "topics": [
+        "health-ai",
+        "embedded-systems",
+        "software-engineering"
+      ],
+      "audience": [
+        "students",
+        "developers",
+        "innovators"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Agadir"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": "Faculté des Sciences d’Agadir"
+      },
+      "dates": {
+        "start": "2025-12-05",
+        "end": "2025-12-06"
+      },
+      "deadlines": [],
+      "links": {
+        "registration": "https://docs.google.com/forms/d/e/1FAIpQLSdI5tnUdcmfL6c7B7H438ifj14YwwP4Z4z9x0-nHXZG75LIkQ/viewform"
+      }
+    },
+    {
+      "id": "ai4impact-hackathon-2026",
+      "title": "AI for Impact Hackathon 2026",
+      "event_type": [
+        "hackathon"
+      ],
+      "description": "Hackathon associated with the AI for Impact Spring School in Ben Guerir.",
+      "topics": [
+        "artificial-intelligence",
+        "social-impact",
+        "innovation"
+      ],
+      "audience": [
+        "students",
+        "developers",
+        "researchers"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Benguerir"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://www.ai4impact2026.com/hackathon"
+      }
+    },
+    {
+      "id": "agenticflow-hackathon-2026",
+      "title": "AI HUB Hackathon: AgenticFlow 2026",
+      "event_type": [
+        "hackathon"
+      ],
+      "description": "One-day hackathon in Rabat focused on AI agents and practical applications.",
+      "topics": [
+        "ai-agents",
+        "generative-ai",
+        "artificial-intelligence"
+      ],
+      "audience": [
+        "students",
+        "developers",
+        "entrepreneurs"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Rabat"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": "2026-05-09",
+        "end": "2026-05-09"
+      },
+      "deadlines": [],
+      "links": {}
+    },
+    {
+      "id": "bcg-platinion-hackathon-casablanca-2026",
+      "title": "BCG Platinion Hackathon 2026 – Casablanca",
+      "event_type": [
+        "hackathon"
+      ],
+      "description": "Two-day technology hackathon for AI architects, developers and technology enthusiasts.",
+      "topics": [
+        "artificial-intelligence",
+        "software-engineering",
+        "consulting-tech"
+      ],
+      "audience": [
+        "developers",
+        "architects",
+        "students",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Casablanca"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "registration": "https://bcg.eightfold.ai/events/candidate/landing?plannedEventId=mQKgZMQjn"
+      }
+    },
+    {
+      "id": "codex-hackathon-casablanca-2026",
+      "title": "Codex Hackathon Casablanca 2026",
+      "event_type": [
+        "hackathon"
+      ],
+      "description": "One-day in-person hackathon for building projects with Codex.",
+      "topics": [
+        "coding-agents",
+        "generative-ai",
+        "software-engineering"
+      ],
+      "audience": [
+        "developers",
+        "students",
+        "builders"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Casablanca"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://luma.com/g5ck6gba"
+      }
+    },
+    {
+      "id": "aubeia-africa-hackathon-2026",
+      "title": "AUBEIA Africa AI Hackathon 2026",
+      "event_type": [
+        "hackathon"
+      ],
+      "description": "AI hackathon with a final in Casablanca.",
+      "topics": [
+        "artificial-intelligence",
+        "innovation"
+      ],
+      "audience": [
+        "students",
+        "developers",
+        "innovators"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Casablanca"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": "2026-11-14",
+        "end": "2026-11-14"
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://beninaicommunity.com/aubeia_africa/hackathon"
+      }
+    },
+    {
+      "id": "alkhawarizmi-hpc-ai-hackathon-2026",
+      "title": "Al-Khawarizmi Tour 2026 Online HPC & AI Hackathon",
+      "event_type": [
+        "hackathon"
+      ],
+      "description": "Six-weekend online hackathon on HPC and AI applications.",
+      "topics": [
+        "high-performance-computing",
+        "artificial-intelligence",
+        "optimization"
+      ],
+      "audience": [
+        "students",
+        "developers",
+        "researchers"
+      ],
+      "organizers": [],
+      "format": "online",
+      "location": {
+        "cities": [],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": "2026-10-03",
+        "end": "2026-11-07"
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://alkhawarizmi-tour.org/event/call-for-online-hackathon"
+      }
+    },
+    {
+      "id": "smart-cities-hackathon-2026",
+      "title": "Smart Cities Hackathon 2026",
+      "event_type": [
+        "hackathon"
+      ],
+      "description": "Hackathon for innovative smart-city solutions.",
+      "topics": [
+        "smart-cities",
+        "artificial-intelligence",
+        "iot",
+        "urban-tech"
+      ],
+      "audience": [
+        "students",
+        "developers",
+        "innovators"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "registration": "https://docs.google.com/forms/d/e/1FAIpQLSc2Vok66n5i6C4cL7bZWUgnQUUDfszs0l9H_ylnoRPKE4zhUg/viewform"
+      }
+    },
+    {
+      "id": "ai4impact-spring-school-2026",
+      "title": "Spring School – AI for Impact 2026",
+      "event_type": [
+        "spring_school"
+      ],
+      "description": "Three-day school on artificial intelligence for real-world impact.",
+      "topics": [
+        "artificial-intelligence",
+        "ai-for-good",
+        "applied-ai"
+      ],
+      "audience": [
+        "students",
+        "researchers",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Benguerir"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": "2026-03-23",
+        "end": "2026-03-25"
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://www.ai4impact2026.com/"
+      }
+    },
+    {
+      "id": "arabic-nlp-school-2026",
+      "title": "Arabic NLP School 2026",
+      "event_type": [
+        "school",
+        "workshop"
+      ],
+      "description": "One-day Arabic NLP school co-located with EACL 2026.",
+      "topics": [
+        "natural-language-processing",
+        "arabic-nlp",
+        "large-language-models"
+      ],
+      "audience": [
+        "students",
+        "researchers"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Rabat"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": "2026-03-24",
+        "end": "2026-03-24"
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://arabicnlpschool2026.sigarab.org/"
+      }
+    },
+    {
+      "id": "quantum-impact-hackathon-rabat-2026",
+      "title": "Quantum Impact Hackathon – Rabat 2026",
+      "event_type": [
+        "hackathon",
+        "workshop"
+      ],
+      "description": "Hands-on regional event applying quantum computing to real-world challenges with societal relevance.",
+      "topics": [
+        "quantum-computing",
+        "quantum-algorithms",
+        "innovation"
+      ],
+      "audience": [
+        "students",
+        "young-researchers"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Rabat"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://indico.cern.ch/event/1625966/overview"
+      }
+    },
+    {
+      "id": "scai-morocco-summer-school-2026",
+      "title": "2nd International Summer School on Artificial Intelligence – Morocco",
+      "event_type": [
+        "summer_school"
+      ],
+      "description": "Summer school on inclusive and responsible AI for socio-technical impact and global challenges.",
+      "topics": [
+        "responsible-ai",
+        "artificial-intelligence",
+        "ai-for-good"
+      ],
+      "audience": [
+        "students",
+        "researchers"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://scai.sorbonne-universite.fr/events/2nd-summer-school-maroc?r=19"
+      }
+    },
+    {
+      "id": "aseai-2026",
+      "title": "African Fall School on Software Engineering & AI 2026",
+      "event_type": [
+        "autumn_school"
+      ],
+      "description": "African fall school bringing global scholars to Rabat for software engineering and AI training.",
+      "topics": [
+        "software-engineering",
+        "artificial-intelligence",
+        "research-methods"
+      ],
+      "audience": [
+        "students",
+        "researchers"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Rabat"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": "ENSIAS, Mohammed V University"
+      },
+      "dates": {
+        "start": "2026-09-28",
+        "end": "2026-09-30"
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://conf.researchr.org/home/aseai-2026"
+      }
+    },
+    {
+      "id": "maidss-2027",
+      "title": "MAIDSS 2027 – International Conference on Modern Artificial Intelligence & Data Science Systems",
+      "event_type": [
+        "conference"
+      ],
+      "description": "Hybrid research conference on AI, data science and applications to societal challenges.",
+      "topics": [
+        "artificial-intelligence",
+        "data-science",
+        "robotics",
+        "cybersecurity"
+      ],
+      "audience": [
+        "researchers",
+        "students",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "hybrid",
+      "location": {
+        "cities": [
+          "Rabat"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": "Faculty of Sciences, Mohammed V University"
+      },
+      "dates": {
+        "start": "2027-02-02",
+        "end": "2027-02-04"
+      },
+      "deadlines": [
+        {
+          "type": "paper_submission",
+          "date": "2026-11-30"
+        },
+        {
+          "type": "notification",
+          "date": "2027-01-10"
+        },
+        {
+          "type": "camera_ready",
+          "date": "2027-01-15"
+        }
+      ],
+      "links": {
+        "website": "https://maidss.org/maidss27/"
+      }
+    },
+    {
+      "id": "aisec-2027",
+      "title": "AISEC 2027 – AI & Cybersecurity International Summit",
+      "event_type": [
+        "conference",
+        "summit"
+      ],
+      "description": "International summit connecting AI research, cybersecurity, industry and institutions.",
+      "topics": [
+        "artificial-intelligence",
+        "cybersecurity",
+        "responsible-ai"
+      ],
+      "audience": [
+        "researchers",
+        "students",
+        "professionals",
+        "institutions"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Dakhla"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": "2027-05-07",
+        "end": "2027-05-09"
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://aisec.uca.ma/"
+      }
+    },
+    {
+      "id": "aisec-hack-the-intelligence-2027",
+      "title": "Hack The Intelligence – AISEC 2027",
+      "event_type": [
+        "hackathon",
+        "competition"
+      ],
+      "description": "National innovation competition with AI, cybersecurity, IoT and smart-city tracks.",
+      "topics": [
+        "artificial-intelligence",
+        "cybersecurity",
+        "iot",
+        "smart-cities"
+      ],
+      "audience": [
+        "students",
+        "innovators"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Dakhla"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": null,
+        "end": null
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://aisec.uca.ma/hackathon/index.html",
+        "registration": "https://forms.gle/PekPTzDi6UmSXzTR7"
+      }
+    },
+    {
+      "id": "ianlp-2027",
+      "title": "IANLP 2027 – International Conference on Artificial Intelligence and Natural Language Processing",
+      "event_type": [
+        "conference"
+      ],
+      "description": "International AI and NLP conference covering LLMs, generative AI, agents, data science and intelligent systems.",
+      "topics": [
+        "natural-language-processing",
+        "large-language-models",
+        "generative-ai",
+        "ai-agents"
+      ],
+      "audience": [
+        "researchers",
+        "students",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Rabat"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": "ENSIAS, Mohammed V University"
+      },
+      "dates": {
+        "start": "2027-07-01",
+        "end": "2027-07-03"
+      },
+      "deadlines": [
+        {
+          "type": "notification",
+          "date": "2027-05-10"
+        },
+        {
+          "type": "camera_ready",
+          "date": "2027-06-01"
+        }
+      ],
+      "links": {
+        "website": "https://ianlpconf.org/"
+      }
+    },
+    {
+      "id": "ic2aict-2027",
+      "title": "IC2AICT'27 – International Conference on Advanced AI and Cloud Technologies",
+      "event_type": [
+        "conference"
+      ],
+      "description": "Research conference on AI, cloud computing, data engineering and cybersecurity.",
+      "topics": [
+        "artificial-intelligence",
+        "cloud",
+        "data-engineering",
+        "cybersecurity"
+      ],
+      "audience": [
+        "researchers",
+        "phd-students",
+        "professionals"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Casablanca"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": "Faculty of Sciences Ain Chock, Hassan II University"
+      },
+      "dates": {
+        "start": "2027-10-06",
+        "end": "2027-10-07"
+      },
+      "deadlines": [
+        {
+          "type": "paper_submission",
+          "date": "2027-05-31"
+        },
+        {
+          "type": "notification",
+          "date": "2027-07-15"
+        },
+        {
+          "type": "camera_ready",
+          "date": "2027-08-05"
+        },
+        {
+          "type": "author_registration",
+          "date": "2027-08-15"
+        }
+      ],
+      "links": {
+        "website": "https://ic2aict.org/"
+      }
+    },
+    {
+      "id": "gitex-africa-2027",
+      "title": "GITEX Africa Morocco 2027",
+      "event_type": [
+        "expo",
+        "conference",
+        "summit"
+      ],
+      "description": "Large African technology and startup event spanning AI, cybersecurity, cloud, fintech, smart cities and digital infrastructure.",
+      "topics": [
+        "artificial-intelligence",
+        "cybersecurity",
+        "cloud",
+        "fintech",
+        "startups"
+      ],
+      "audience": [
+        "professionals",
+        "startups",
+        "investors",
+        "policymakers",
+        "developers"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Marrakech"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": "2027-04-26",
+        "end": "2027-04-28"
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://www.gitexafrica.com/"
+      }
+    },
+    {
+      "id": "aicd-morocco-hackathon-2027",
+      "title": "AICD Global Hackathon 2027 – Morocco Round",
+      "event_type": [
+        "hackathon",
+        "competition"
+      ],
+      "description": "Online Morocco round where teams build an app and its AI agent, with the winner advancing to the Africa final.",
+      "topics": [
+        "ai-agents",
+        "generative-ai",
+        "application-development"
+      ],
+      "audience": [
+        "developers",
+        "students",
+        "builders"
+      ],
+      "organizers": [],
+      "format": "online",
+      "location": {
+        "cities": [
+          "Online"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": "2027-02-08",
+        "end": "2027-02-21"
+      },
+      "deadlines": [
+        {
+          "type": "team_application",
+          "date": "2027-01-05"
+        }
+      ],
+      "links": {
+        "website": "https://aicommunitydays.ai/hackathon/morocco",
+        "series": "https://aicommunitydays.ai/hackathon"
+      }
+    },
+    {
+      "id": "learning-by-doing-ai-hackathon-2027",
+      "title": "Hackathon: Learning by Doing AI",
+      "event_type": [
+        "hackathon"
+      ],
+      "description": "Hands-on student hackathon focused on RAG, MLOps and vector databases.",
+      "topics": [
+        "retrieval-augmented-generation",
+        "mlops",
+        "vector-databases",
+        "generative-ai"
+      ],
+      "audience": [
+        "students",
+        "developers"
+      ],
+      "organizers": [],
+      "format": "in_person",
+      "location": {
+        "cities": [
+          "Salé"
+        ],
+        "countries": [
+          "Morocco"
+        ],
+        "venue": null
+      },
+      "dates": {
+        "start": "2027-01-20",
+        "end": "2027-01-20"
+      },
+      "deadlines": [],
+      "links": {
+        "website": "https://smia.ma/fr/events/hackathon-2027/"
+      }
+    }
+  ]
+}

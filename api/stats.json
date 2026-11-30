@@ -1,0 +1,21 @@
+{
+  "events": 41,
+  "cities": 12,
+  "event_types": 12,
+  "topics": 60,
+  "dated_events": 23,
+  "by_event_type": {
+    "autumn_school": 2,
+    "competition": 2,
+    "conference": 19,
+    "expo": 1,
+    "forum": 1,
+    "hackathon": 14,
+    "school": 1,
+    "spring_school": 1,
+    "summer_school": 1,
+    "summit": 2,
+    "symposium": 1,
+    "workshop": 7
+  }
+}

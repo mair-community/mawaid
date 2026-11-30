@@ -1,0 +1,54 @@
+name: Add an event
+description: Suggest an AI-related event taking place in Morocco.
+title: "[Event]: "
+labels: ["catalog", "event"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Event name
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: Event website, organizer page, or official registration page.
+    validations:
+      required: true
+  - type: input
+    id: city
+    attributes:
+      label: City or cities
+  - type: input
+    id: dates
+    attributes:
+      label: Event dates
+  - type: dropdown
+    id: type
+    attributes:
+      label: Event type
+      options:
+        - conference
+        - workshop
+        - hackathon
+        - summer_school
+        - winter_school
+        - spring_school
+        - autumn_school
+        - school
+        - meetup
+        - seminar
+        - competition
+        - symposium
+        - bootcamp
+        - summit
+        - forum
+        - expo
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Deadlines, organizers, topics, venue, or anything useful for review.
