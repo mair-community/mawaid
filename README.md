@@ -71,7 +71,9 @@ docs/
 scripts/
   validate_catalog.py
   build_stats.py
-  serve.py
+
+website/
+  index.html, web/, scripts/   # the mawaid.mair.ma site
 
 api/
   stats.json
@@ -126,6 +128,19 @@ Each event follows the same basic structure:
   }
 }
 ```
+
+## Website
+
+The site at [mawaid.mair.ma](https://mawaid.mair.ma/) lives in `website/` and reads `catalog/events.json` directly. To run it locally:
+
+```bash
+cd website
+npm ci
+npm run build
+npm run dev      # http://localhost:8100/
+```
+
+It deploys with Cloudflare Pages from `main` (build output `website/dist`). See [`website/README.md`](website/README.md) for the build command, deployment settings and the pages it serves.
 
 ## How to contribute
 

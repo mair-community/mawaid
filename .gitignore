@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .DS_Store
 .vscode/
+node_modules/
+website/dist/
+website/web/dist/
